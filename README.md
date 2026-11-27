@@ -1,7 +1,7 @@
 <h1 align="center">Oii 👋</h1>
 
 <p align="center">
-  <a href="mailto:larapalmeira38@gmail.com">
+  <a href="mailto:marchesilara29@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/lara-palmeira-679793303/" target="_blank">
