@@ -1,4 +1,4 @@
-# Cobrinha que come os quadradinhos de contribuição.
+# Gera a cobrinha que come os quadradinhos de contribuição.
 # Roda sozinha uma vez por dia e também pode ser rodada à mão:
 # aba Actions > Snake > Run workflow.
 # As imagens ficam na branch "output".
