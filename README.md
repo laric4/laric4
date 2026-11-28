@@ -34,7 +34,6 @@ My favorite side of development is the **front-end**: turning ideas into clean, 
 - Studying **Computer Science**
 - Favorite area: **front-end development**
 - Always learning new languages, tools and frameworks
-- You can also find me streaming on **Twitch**
 - Reach me by e-mail or LinkedIn (links above)
 
 ---
