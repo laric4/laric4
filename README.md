@@ -1,30 +1,30 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0010,100:9B1B30&height=200&section=header&text=Hi,%20I'm%20Lara!&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Lara!" />
 </p>
 
 <p align="center">
   <a href="https://github.com/laric4">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C2185B&center=true&vCenter=true&width=520&lines=Computer+Science+student;Front-end+enthusiast;Always+learning+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B0304A&center=true&vCenter=true&width=520&lines=Computer+Science+student;Front-end+enthusiast;Always+learning+something+new" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="mailto:marchesilara29@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/-Gmail-%23800020?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/lara-palmeira-679793303/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/-LinkedIn-%236B0F1A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/lrmrchs" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/-Instagram-%239B1B30?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://www.twitch.tv/laroquildes" target="_blank">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
+    <img src="https://img.shields.io/badge/Twitch-4A0010?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
   </a>
 </p>
 
----
+<p align="center">🥀 ⋆ 🌹 ⋆ 🥀</p>
 
 ### About me
 
@@ -36,7 +36,7 @@ My favorite side of development is the **front-end**: turning ideas into clean, 
 - Always learning new languages, tools and frameworks
 - Reach me by e-mail or LinkedIn (links above)
 
----
+<p align="center">🥀 ⋆ 🌹 ⋆ 🥀</p>
 
 ### Front-end
 
@@ -56,13 +56,13 @@ My favorite side of development is the **front-end**: turning ideas into clean, 
   <img src="https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white" alt="Mermaid" />
 </p>
 
----
+<p align="center">🥀 ⋆ 🌹 ⋆ 🥀</p>
 
 ### GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=laric4&show_icons=true&theme=radical&hide_border=true&count_private=true&hide_rank=true" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=laric4&theme=radical&hide_border=true" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=laric4&show_icons=true&hide_border=true&count_private=true&hide_rank=true&bg_color=2A0A10&title_color=E05A7A&icon_color=B0304A&text_color=F2D7DC" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=laric4&hide_border=true&background=2A0A10&ring=B0304A&fire=E05A7A&currStreakNum=F2D7DC&sideNums=E05A7A&currStreakLabel=E05A7A&sideLabels=F2D7DC&dates=C98A96&stroke=6B0F1A" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -75,5 +75,5 @@ My favorite side of development is the **front-end**: turning ideas into clean, 
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B1B30,100:4A0010&height=120&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:800020,100:2B0005&height=120&section=footer" alt="Footer" />
 </p>
